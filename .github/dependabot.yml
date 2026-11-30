@@ -1,6 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: "github-actions"
+    open-pull-requests-limit: 20
     directory: "/"
     schedule:
       interval: "weekly"
@@ -11,6 +12,7 @@ updates:
         patterns:
           - "*"
   - package-ecosystem: bundler
+    open-pull-requests-limit: 20
     directory: /
     schedule:
       interval: weekly
