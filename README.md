@@ -57,6 +57,7 @@ Here are some notable community-maintained gems:
 * [huginn_naive_bayes_agent](https://github.com/nogre/huginn_naive_bayes_agent): Naive Bayes machine learning classifier for events
 * [huginn_mastodon_publish_agent](https://github.com/hihouhou/huginn_mastodon_publish_agent): Publish to Mastodon
 * [huginn_github_notifications_agent](https://github.com/joenas/huginn_github_notifications_agent): Fetch GitHub notifications
+* [huginn_fileferry_agent](https://github.com/mikando/huginn_fileferry_agent): Share files with expiring links and check FileFerry credits
 
 ## Contributing
 
