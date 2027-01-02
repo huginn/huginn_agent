@@ -57,6 +57,7 @@ Here are some notable community-maintained gems:
 * [huginn_naive_bayes_agent](https://github.com/nogre/huginn_naive_bayes_agent): Naive Bayes machine learning classifier for events
 * [huginn_mastodon_publish_agent](https://github.com/hihouhou/huginn_mastodon_publish_agent): Publish to Mastodon
 * [huginn_github_notifications_agent](https://github.com/joenas/huginn_github_notifications_agent): Fetch GitHub notifications
+* [huginn_farazsms_agent](https://github.com/farazsms/huginn_farazsms_agent): Send simple and pattern SMS messages with Faraz SMS
 
 ## Contributing
 
